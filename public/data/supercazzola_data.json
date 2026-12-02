@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T10:34:57.628827",
+  "generated_at": "2026-12-02T17:23:48.388806",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 10,
-      "used_fallback": false,
+      "n_testi": 3,
+      "used_fallback": true,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Si terrà domani, martedì 1° dicembre alle ore 15 al Circo Massimo di Roma &#8211; con appuntamento presso Belvedere Romolo e Remo, piazzale Ugo La Malfa &#8211; la conferenza stampa di presentazione di “Atreju 2026 &#8211; Il futuro ci chiama ancora”, in programma dal 4 al 13 dicembre prossimi. Saranno presenti: il responsabile organizzazione di [&#8230;] L'articolo Atreju: martedì 1 dicembre conf",
+          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
           "score": 50,
           "convoluted_phrases": []
         }
@@ -55,7 +55,7 @@
       },
       "top_samples": [
         {
-          "text": "Tutelare la sanità pubblica senza sacrificare l’ambiente. La battaglia che il Movimento 5 Stelle sta combattendo in Piemonte, da mesi e mesi, va in questa direzione. La difesa della sanità e dell’ambiente sono due facce della stessa medaglia, inscindibili, ma c’è chi se ne dimentica e nasconde la testa sotto la sabbia. Torino ha bisogno [&#8230;] di Alberto Unia, consigliere Movimento 5 Stelle Pie",
+          "text": "Mentre il dibattito pubblico parla di economia di guerra e di miliardi spesi in armi, noi scegliamo di parlare di bambini, di musica e di futuro. Il Gruppo Territoriale M5S Alessandria vi invita a &#8220;Dove cresce una nota cresce la pace&#8221;, un incontro per presentare il Disegno di Legge per gli Asili musicali a prima [&#8230;] Ad Alessandria la presentazione della proposta di legge sugli as",
           "score": 50,
           "convoluted_phrases": []
         }
