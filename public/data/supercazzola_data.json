@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T17:23:48.388806",
+  "generated_at": "2026-12-03T21:25:45.263440",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 3,
-      "used_fallback": true,
+      "n_testi": 10,
+      "used_fallback": false,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
+          "text": "Prende il via domani, venerdì 4 dicembre, Atreju 2026 &#8220;Il Futuro ci chiama ancora&#8221;, in programma al Circo Massimo di Roma fino al 13 dicembre. Politici nazionali e internazionali, grandi nomi dello sport e del mondo dello spettacolo e l&#8217;intervento clou di Giorgia Meloni, previsto per sabato 5 dicembre. Alle ore 16 taglio del nastro [&#8230;] L'articolo Al via Atreju, domani il ta",
           "score": 50,
           "convoluted_phrases": []
         }
@@ -55,7 +55,7 @@
       },
       "top_samples": [
         {
-          "text": "Mentre il dibattito pubblico parla di economia di guerra e di miliardi spesi in armi, noi scegliamo di parlare di bambini, di musica e di futuro. Il Gruppo Territoriale M5S Alessandria vi invita a &#8220;Dove cresce una nota cresce la pace&#8221;, un incontro per presentare il Disegno di Legge per gli Asili musicali a prima [&#8230;] Ad Alessandria la presentazione della proposta di legge sugli as",
+          "text": "Si chiude un&#8217;edizione straordinaria di Alberi per il futuro, la storica iniziativa del MoVimento 5 Stelle che quest&#8217;anno è arrivata all&#8217;undicesima edizione. Vogliamo dirvi grazie di cuore per la grandissima partecipazione! Dalla Sicilia al Piemonte, passando per la Toscana e le Marche, ha partecipato tutta Italia. Nei parchi, nelle piazze, nelle scuole e nei giardini [&#8230;] Si",
           "score": 50,
           "convoluted_phrases": []
         }
