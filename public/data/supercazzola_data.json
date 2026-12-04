@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T21:25:45.263440",
+  "generated_at": "2026-12-04T10:58:56.167378",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 10,
-      "used_fallback": false,
+      "n_testi": 3,
+      "used_fallback": true,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Prende il via domani, venerdì 4 dicembre, Atreju 2026 &#8220;Il Futuro ci chiama ancora&#8221;, in programma al Circo Massimo di Roma fino al 13 dicembre. Politici nazionali e internazionali, grandi nomi dello sport e del mondo dello spettacolo e l&#8217;intervento clou di Giorgia Meloni, previsto per sabato 5 dicembre. Alle ore 16 taglio del nastro [&#8230;] L'articolo Al via Atreju, domani il ta",
+          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
           "score": 50,
           "convoluted_phrases": []
         }
