@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T03:13:25.396868",
+  "generated_at": "2026-12-08T07:30:21.614744",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 10,
-      "used_fallback": false,
+      "n_testi": 3,
+      "used_fallback": true,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Il programma completo &#62;&#62; https://www.atreju.org/programma/ Sabato 5 dicembre è il giorno di Giorgia Meloni ad Atreju 2026 &#8220;Il Futuro ci chiama ancora&#8221;, in corso al Circo Massimo a Roma fino a domenica 13 dicembre. Dibattiti e divertimento in un Villaggio di Natale formato famiglia con pista di pattinaggio su ghiaccio. Alle 12 focus su casa [&#8230;] L'articolo Atreju: l&#8217;a",
+          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
           "score": 50,
           "convoluted_phrases": []
         }
