@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:30:21.614744",
+  "generated_at": "2026-12-09T06:33:32.646001",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 3,
-      "used_fallback": true,
+      "n_testi": 10,
+      "used_fallback": false,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
+          "text": "Il programma completo &#62;&#62; https://www.atreju.org/programma/ Mercoledì 9 dicembre ad Atreju 2026 “Il Futuro ci chiama ancora”, ministri, governatori, attori e campioni dello sport. Al Circo Massimo dibattiti e divertimento in un Villaggio di Natale formato famiglia con pista di pattinaggio su ghiaccio fino a domenica 13 dicembre. Si parte alle 15 con il panel “Oltre [&#8230;] L'articolo Atre",
           "score": 50,
           "convoluted_phrases": []
         }
