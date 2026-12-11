@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T10:16:24.909383",
+  "generated_at": "2026-12-11T11:28:55.917464",
   "parties": [
     {
       "id": "FdI",
       "name": "Fratelli d'Italia",
       "color": "#0D47A1",
-      "n_testi": 3,
-      "used_fallback": true,
+      "n_testi": 10,
+      "used_fallback": false,
       "radar": {
         "Complessità Periodi": 50.0,
         "Vuoto Semantico": 50.0,
@@ -15,7 +15,7 @@
       },
       "top_samples": [
         {
-          "text": "Il Governo sta lavorando con concretezza e determinazione per attuare il cronoprogramma previsto dalla legge di bilancio, valorizzando le risorse del PNRR in sinergia con gli enti locali.",
+          "text": "Il programma completo &#62;&#62; https://www.atreju.org/programma/ Giovedì 10 dicembre ad Atreju 2026 “Il Futuro ci chiama ancora”, un programma ricco di dibattiti e approfondimenti. Al Circo Massimo anche divertimento in un Villaggio di Natale formato famiglia con pista di pattinaggio su ghiaccio fino a domenica 13 dicembre. Alle 15 il panel sulla violenza contro le donne [&#8230;] L'articolo Atr",
           "score": 50,
           "convoluted_phrases": []
         }
@@ -55,7 +55,7 @@
       },
       "top_samples": [
         {
-          "text": "Ci sono idee che restano a lungo inespresse, capacità che aspettano di essere riconosciute, ambizioni che faticano a trovare spazio. Ci sono donne che hanno molto da dire, molto da dare, e che desiderano contribuire a cambiare la realtà in cui vivono. È anche pensando a loro che abbiamo immaginato UNITE Lab- Protagoniste in politica [&#8230;] Ci sono idee che restano a lungo inespresse, capacità c",
+          "text": "Ci siamo! L&#8217;appuntamento più atteso delle feste è tornato! Da giovedì 10 dicembre a domenica 10 gennaio riparte in tutta Italia Giocattoli in Movimento, l&#8217;iniziativa che dal 2009 trasforma i giochi dimenticati in nuovi sorrisi. Peluche che aspettano un nuovo abbraccio, costruzioni ancora tutte da montare, libri pieni di storie da leggere: è il momento [&#8230;] Ci siamo! L&#8217;appunt",
           "score": 50,
           "convoluted_phrases": []
         }
